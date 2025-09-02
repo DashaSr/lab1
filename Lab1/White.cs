@@ -8,7 +8,6 @@ namespace Lab1
 
             // code here
             answer = true;
-            Console.WriteLine($"d = {d}: {answer}");
             // end
 
             return answer;
@@ -86,3 +85,4 @@ namespace Lab1
         }
     }
 }
+
