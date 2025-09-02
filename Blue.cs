@@ -12,7 +12,7 @@
 
             return answer;
         }
-        //dsdsad
+        //dsdsadL,MPK;LMKMLKMLMKLMKLMKLLKMKMLMKLLLLLLLLLLLLLLLLLLLLMKKMLLKMKK
         public bool Task2(double d)
         {
             bool answer = false;
