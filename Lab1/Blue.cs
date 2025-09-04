@@ -7,7 +7,10 @@
             bool answer = false;
 
             // code here
-
+             if (a*b>0 || a==b)
+                 answer = true;
+             else
+                 answer = false;
             // end
 
             return answer;
@@ -84,4 +87,5 @@
             return answer;
         }
     }
+
 }
