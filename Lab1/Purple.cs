@@ -8,7 +8,11 @@
 
             // code here
 
-            // end
+            if (a == 0 || b == 0 || c == 0) answer = false;
+            if (a == 0 && b == 0 && c == 0) answer = true;
+            if (a * b > 0 && b * c > 0) answer = true;
+
+             // end
 
             return answer;
         }
