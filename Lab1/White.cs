@@ -5,9 +5,9 @@
         public bool Task1(double d)
         {
             bool answer = false;
-
+            // ffdfdfdf
             // code here
-
+            answer = true;
             // end
 
             return answer;
@@ -84,4 +84,5 @@
             return answer;
         }
     }
+
 }
