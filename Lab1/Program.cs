@@ -12,8 +12,9 @@
             //Console.WriteLine(white.Task5(0.5));
             //Console.WriteLine(white.Task6(2.5, 1.89, 3));
 
-            //check
+            //check2
         }
     }
 }
+
 
